@@ -961,3 +961,104 @@ progress[value]::-webkit-progress-bar {
     }
     
 }
+
+/* ---- Habilidades (grupos) y Experiencia ---- */
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 960px;
+}
+
+.skill-group{
+    background-color: var(--circulo-colorfond);
+    border-radius: 0.5rem;
+    padding: 1.2rem;
+}
+
+.skill-group > h5{
+    color: var(--verde-titulo);
+    font-size: large;
+    margin-bottom: 0.8rem;
+}
+
+.skill-group > ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-group > ul > li{
+    border: 1px solid var(--verde-titulo);
+    border-radius: 1rem;
+    padding: 0.25rem 0.8rem;
+    font-size: small;
+}
+
+.experiencia-laboral{
+    margin: 4rem 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timeline{
+    width: 100%;
+    max-width: 800px;
+    border-left: 2px solid var(--verde-titulo);
+    padding-left: 1.5rem;
+}
+
+.job{
+    margin-bottom: 2.5rem;
+    position: relative;
+}
+
+.job::before{
+    content: "";
+    position: absolute;
+    left: calc(-1.5rem - 7px);
+    top: 0.3rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--verde-titulo);
+}
+
+.job-title{
+    margin-top: 0;
+    font-size: large;
+    color: var(--verde-titulo);
+}
+
+.job-company{
+    color: var(--color-menu);
+    font-size: small;
+    margin: 0.3rem 0 0.8rem;
+}
+
+.job-company > a{
+    color: var(--verde-titulo);
+    text-decoration: underline;
+}
+
+.job > ul{
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
+
+.job > ul > li{
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 600px){
+    .containerQuiensoy{
+        padding: 0;
+        width: 100%;
+    }
+    #quiensoy{
+        padding: 1rem 1.2rem;
+    }
+}
