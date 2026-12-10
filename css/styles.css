@@ -1062,3 +1062,49 @@ progress[value]::-webkit-progress-bar {
         padding: 1rem 1.2rem;
     }
 }
+
+/* ---- Proyectos profesionales ---- */
+.proyectos-pro{
+    margin: 4rem 1rem 3rem;
+}
+
+.pro-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.pro-card{
+    background-color: var(--circulo-colorfond);
+    border-radius: 0.5rem;
+    padding: 1.4rem;
+    border-top: 3px solid var(--verde-titulo);
+}
+
+.pro-card > h5{
+    color: var(--verde-titulo);
+    font-size: large;
+}
+
+.pro-card > h5 > a{
+    color: var(--verde-titulo);
+    text-decoration: underline;
+}
+
+.pro-tag{
+    color: var(--color-menu);
+    font-size: small;
+    margin: 0.3rem 0 0.8rem;
+}
+
+.pro-card > ul{
+    padding-left: 1.1rem;
+    line-height: 1.6;
+    font-size: small;
+}
+
+.pro-card > ul > li{
+    margin-bottom: 0.4rem;
+}
